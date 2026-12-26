@@ -5,6 +5,9 @@ abstract class Base{
     }
 }
 class Derived extends Base{
+    void fun11(){
+        System.out.println("hello");
+    }
 }
 
 public class Obs4{
